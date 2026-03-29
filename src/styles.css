@@ -1,0 +1,182 @@
+/* Root theme variables */
+:root {
+  --primary-bg: #f9f9fb;
+  --primary-text: #222;
+  --accent: #4f46e5;
+  --input-bg: #fff;
+  --input-border: #d1d5db;
+  --button-bg: var(--accent);
+  --button-text: #fff;
+  --toggle-bg: #e5e7eb;
+  --toggle-icon: #4f46e5;
+}
+
+[data-theme='dark'] {
+  --primary-bg: #18181b;
+  --primary-text: #f3f4f6;
+  --accent: #818cf8;
+  --input-bg: #27272a;
+  --input-border: #3f3f46;
+  --button-bg: var(--accent);
+  --button-text: #18181b;
+  --toggle-bg: #27272a;
+  --toggle-icon: #fbbf24;
+}
+
+body {
+  background: var(--primary-bg);
+  color: var(--primary-text);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+.app-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: var(--input-bg);
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+}
+
+.theme-toggle button {
+  background: var(--toggle-bg);
+  border: none;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.theme-toggle svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  fill: var(--toggle-icon);
+}
+
+.search-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.search-bar input[type='text'] {
+  flex: 1;
+  padding: 0.7rem 1rem;
+  border: 1.5px solid var(--input-border);
+  border-radius: 0.7rem;
+  background: var(--input-bg);
+  color: var(--primary-text);
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.search-bar input[type='text']:focus {
+  border-color: var(--accent);
+}
+
+.search-bar button {
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: none;
+  border-radius: 0.7rem;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(79,70,229,0.08);
+}
+
+.search-bar button:hover {
+  background: #6366f1;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    margin: 0.5rem;
+    padding: 1rem;
+  }
+  .search-bar input[type='text'],
+  .search-bar button {
+    font-size: 0.95rem;
+    padding: 0.6rem 0.8rem;
+  }
+}
+
+.App {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+    color: #333;
+}
+
+.dictionary-container {
+    max-width: 700px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+input {
+    padding: 12px 15px;
+    font-size: 16px;
+    width: 65%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0077cc;
+    box-shadow: 0 0 0 2px rgba(0, 119, 204, 0.2);
+}
+
+button {
+    padding: 12px 20px;
+    margin-left: 10px;
+    font-size: 16px;
+    background-color: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005fa3;
+}
+
+.definition {
+    margin-top: 30px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222;
+}
+
+.error {
+    color: #cc0000;
+    margin-top: 15px;
+    font-weight: bold;
+}
